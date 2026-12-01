@@ -1,0 +1,258 @@
+{
+ "verificado_em": "2026-12-01 15:58",
+ "fontes": {
+  "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/244751": {
+   "ok": true,
+   "hash": "5cbeea260bae423b",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/245236": {
+   "ok": true,
+   "hash": "3e9def0961443907",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/controladoria_geral/w/acesso_a_informacao/149594": {
+   "ok": true,
+   "hash": "99b995be26d6fa27",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/controladoria_geral/w/acesso_a_informacao/151866": {
+   "ok": true,
+   "hash": "389a76e7b2b5cf84",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061": {
+   "ok": true,
+   "hash": "3830ee2257725f75",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512": {
+   "ok": true,
+   "hash": "03916cc1db095cd1",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/gestao/w/acesso_a_informacao/178024": {
+   "ok": true,
+   "hash": "61d1a9c63a4a8d42",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/gestao/w/acesso_a_informacao/23582": {
+   "ok": true,
+   "hash": "44bb556a5dc5358d",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964": {
+   "ok": true,
+   "hash": "79fe868e77b4e0d9",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974": {
+   "ok": true,
+   "hash": "f286b70c47e260d0",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/justica/w/acesso_a_informacao/247951": {
+   "ok": true,
+   "hash": "4981b67a188cbc54",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/justica/w/acesso_a_informacao/315": {
+   "ok": true,
+   "hash": "42d894d5c5fbabb0",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/planejamento/w/a-secretaria": {
+   "ok": true,
+   "hash": "3b3ca1d98c344e01",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/planejamento/w/equipe": {
+   "ok": true,
+   "hash": "ca8bff31708a5071",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/planejamento/w/equipe-seplan": {
+   "ok": true,
+   "hash": "ca8bff31708a5071",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/procuradoria_geral/w/acesso_a_informacao/178678": {
+   "ok": true,
+   "hash": "7063c72fa8c7fb83",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/procuradoria_geral/w/acesso_a_informacao/309349": {
+   "ok": true,
+   "hash": "69443d9a2f1da29e",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/relacoes_institucionais/w/listadeservidores": {
+   "ok": true,
+   "hash": "0c1a17d0a54e51c2",
+   "mudou": false
+  },
+  "https://prefeitura.sp.gov.br/web/relacoes_institucionais/w/organogramaeestrutura": {
+   "ok": true,
+   "hash": "059b0f5bd39a4371",
+   "mudou": false
+  }
+ },
+ "registros": {
+  "smc-gab": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-adj": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-cg": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-atpc": {
+   "status": "revisar",
+   "faltando": [
+    "telefone"
+   ]
+  },
+  "smc-ac": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-aj": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-ep": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-caf": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-spar": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-sti": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-cfoc": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-promac": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-cprog": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-sfc": {
+   "status": "revisar",
+   "faltando": [
+    "e-mail"
+   ]
+  },
+  "smc-ncc": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-ccult": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-csmb": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-dph": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-conpresp": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-ahm": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-dmu": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-bma": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-ccsp": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-ccj": {
+   "status": "ok",
+   "faltando": []
+  },
+  "smc-emia": {
+   "status": "revisar",
+   "faltando": [
+    "e-mail"
+   ]
+  },
+  "smc-atd": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-sgm": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-seges": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-seclima": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-casa-civil": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-seri": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-smj": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-pgm": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-cgm": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-seplan": {
+   "status": "ok",
+   "faltando": []
+  },
+  "mat-seplan-informa-es": {
+   "status": "revisar",
+   "faltando": [
+    "e-mail"
+   ]
+  },
+  "mat-sedp": {
+   "status": "ok",
+   "faltando": []
+  }
+ }
+}
