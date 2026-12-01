@@ -1,0 +1,35 @@
+name: Verificar fontes oficiais
+
+on:
+  schedule:
+    - cron: "0 9 1 * *"   # dia 1 de cada mês, 06:00 em São Paulo
+  workflow_dispatch:       # botão "Run workflow" (usado pelo botão da página)
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: verificar
+  cancel-in-progress: false
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3 beautifulsoup4==4.12.3
+      - run: python scripts/verificar_fontes.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Salvar resultado
+        run: |
+          git config user.name "verificador-contatos"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/status.json fontes/
+          git diff --cached --quiet || git commit -m "Verificação das fontes: $(date -u +%Y-%m-%d)"
+          git push

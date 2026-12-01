@@ -1,0 +1,551 @@
+{
+ "atualizado_em": "2026-12-01",
+ "smc": [
+  {
+   "g": "Gabinete",
+   "sigla": "GAB",
+   "unidade": "Secretário Municipal",
+   "titular": "José Antônio Silva Parente (Totó Parente)",
+   "andar": 8,
+   "tel": "3397-0010",
+   "email": "agendasmc@prefeitura.sp.gov.br",
+   "id": "smc-gab",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Gabinete",
+   "sigla": "ADJ",
+   "unidade": "Secretário-Adjunto",
+   "titular": "Rodrigo Massi da Silva",
+   "andar": 10,
+   "tel": "3397-0094",
+   "email": "",
+   "id": "smc-adj",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Gabinete",
+   "sigla": "CG",
+   "unidade": "Chefia de Gabinete",
+   "titular": "Rogério Custódio de Oliveira",
+   "andar": 9,
+   "tel": "3397-0014",
+   "email": "",
+   "id": "smc-cg",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Assessorias",
+   "sigla": "ATPC",
+   "unidade": "Assessoria Técnica e de Política Cultural",
+   "titular": "Juliana Pereira Cardoso",
+   "andar": 9,
+   "tel": "3397-0056",
+   "email": "smc.atpc@prefeitura.sp.gov.br",
+   "id": "smc-atpc",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Assessorias",
+   "sigla": "AC",
+   "unidade": "Assessoria de Comunicação",
+   "titular": "Suzane Rodrigues Ferreira",
+   "andar": 8,
+   "tel": "3397-0050",
+   "email": "smcimprensa@prefeitura.sp.gov.br",
+   "id": "smc-ac",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Assessorias",
+   "sigla": "AJ",
+   "unidade": "Assessoria Jurídica",
+   "titular": "Raquel Sajovic Jorge Ferraz",
+   "andar": 7,
+   "tel": "3397-0029",
+   "email": "smcassessoriajuridica@prefeitura.sp.gov.br",
+   "id": "smc-aj",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Assessorias",
+   "sigla": "EP",
+   "unidade": "Emendas Parlamentares",
+   "titular": "João Victor Travassos Santos",
+   "andar": null,
+   "tel": "",
+   "email": "",
+   "id": "smc-ep",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Área-meio",
+   "sigla": "CAF",
+   "unidade": "Coordenadoria de Administração e Finanças",
+   "titular": "Pamela Batista Ricardo",
+   "andar": 7,
+   "tel": "3397-0040",
+   "email": "smccaf@prefeitura.sp.gov.br",
+   "id": "smc-caf",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Área-meio",
+   "sigla": "SPAR",
+   "unidade": "Supervisão de Parcerias e Prestação de Contas",
+   "titular": "Guilherme Silva Brito",
+   "andar": null,
+   "tel": "",
+   "email": "",
+   "id": "smc-spar",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Área-meio",
+   "sigla": "STI",
+   "unidade": "Supervisão de Tecnologia da Informação",
+   "titular": "Bruno Silva dos Santos",
+   "andar": 2,
+   "tel": "3397-0007",
+   "email": "brunosantos@prefeitura.sp.gov.br",
+   "id": "smc-sti",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "CFOC",
+   "unidade": "Coordenadoria de Fomento e Cidadania Cultural",
+   "titular": "Matheus Fernandes Alves Lopes",
+   "andar": 3,
+   "tel": "3397-0033",
+   "email": "coordenacaocfoc@prefeitura.sp.gov.br",
+   "id": "smc-cfoc",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "PROMAC",
+   "unidade": "Programa Municipal de Apoio a Projetos Culturais",
+   "titular": "Maria Magali Rocha",
+   "andar": 3,
+   "tel": "3397-0063",
+   "email": "projetospromac@prefeitura.sp.gov.br",
+   "id": "smc-promac",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "CPROG",
+   "unidade": "Coordenadoria de Programação Cultural",
+   "titular": "Ramirez Augusto Lopes Tosta",
+   "andar": 9,
+   "tel": "3397-0115",
+   "email": "rtosta@prefeitura.sp.gov.br",
+   "id": "smc-cprog",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "SFC",
+   "unidade": "Supervisão de Formação Cultural",
+   "titular": "Niníve Loriani Ferreira do Nascimento",
+   "andar": 4,
+   "tel": "3397-0165",
+   "email": "smcformacao@gmail.com",
+   "id": "smc-sfc",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "NCC",
+   "unidade": "Núcleo das Casas de Cultura",
+   "titular": "Lucas Rodrigues Dantas de Souza",
+   "andar": 5,
+   "tel": "3397-0170",
+   "email": "casasdecultura@prefeitura.sp.gov.br",
+   "id": "smc-ncc",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "CCULT",
+   "unidade": "Coordenadoria de Centros Culturais e Teatros",
+   "titular": "Fábio Penna Montanni",
+   "andar": 7,
+   "tel": "3397-0039",
+   "email": "fpenna@prefeitura.sp.gov.br",
+   "id": "smc-ccult",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Finalísticas",
+   "sigla": "CSMB",
+   "unidade": "Coordenadoria do Sistema Municipal de Bibliotecas",
+   "titular": "Juliana Lazarin",
+   "local": "R. Catão, 611",
+   "tel": "3861-5330",
+   "email": "jlazarim@prefeitura.sp.gov.br",
+   "id": "smc-csmb",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Patrimônio",
+   "sigla": "DPH",
+   "unidade": "Departamento do Patrimônio Histórico",
+   "titular": "Marília Alves Barbour",
+   "andar": 10,
+   "tel": "3397-0200",
+   "email": "dphgabinete@prefeitura.sp.gov.br",
+   "id": "smc-dph",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Patrimônio",
+   "sigla": "CONPRESP",
+   "unidade": "Conselho de Preservação do Patrimônio",
+   "titular": "Ricardo Ferrari Nogueira / Wilson Levy (divergência)",
+   "andar": 11,
+   "tel": "3397-0116",
+   "email": "conpresp@prefeitura.sp.gov.br",
+   "id": "smc-conpresp",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ],
+   "checar_nomes": [
+    "Ricardo Ferrari Nogueira",
+    "Wilson Levy"
+   ]
+  },
+  {
+   "g": "Patrimônio",
+   "sigla": "AHM",
+   "unidade": "Arquivo Histórico Municipal",
+   "titular": "Paulo Henrique Yuzo Thuchimoto",
+   "local": "Pça. Cel. Fernando Prestes, 152",
+   "tel": "3396-6047",
+   "email": "faleconosco.ahm@prefeitura.sp.gov.br",
+   "id": "smc-ahm",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Equipamentos",
+   "sigla": "DMU",
+   "unidade": "Museu da Cidade de São Paulo",
+   "titular": "Marcos Cartum",
+   "local": "R. Roberto Simonsen, 136",
+   "tel": "3105-6118 r. 102",
+   "email": "museudacidade@prefeitura.sp.gov.br",
+   "id": "smc-dmu",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Equipamentos",
+   "sigla": "BMA",
+   "unidade": "Biblioteca Mário de Andrade",
+   "titular": "Luiza Helena Thesin",
+   "local": "R. da Consolação, 94",
+   "tel": "3150-9457",
+   "email": "bma@prefeitura.sp.gov.br",
+   "id": "smc-bma",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Equipamentos",
+   "sigla": "CCSP",
+   "unidade": "Centro Cultural São Paulo",
+   "titular": "José Mauro Gnaspini",
+   "local": "R. Vergueiro, 1000",
+   "tel": "3397-4001",
+   "email": "diretoriacentroculturalsp@prefeitura.sp.gov.br",
+   "id": "smc-ccsp",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Equipamentos",
+   "sigla": "CCJ",
+   "unidade": "Centro Cultural da Juventude",
+   "titular": "Vanessa Dias de Oliveira",
+   "local": "",
+   "tel": "",
+   "email": "",
+   "id": "smc-ccj",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Equipamentos",
+   "sigla": "EMIA",
+   "unidade": "Escola Municipal de Iniciação Artística",
+   "titular": "Alberto Lima",
+   "local": "Jabaquara",
+   "tel": "5017-7552",
+   "email": "emiasaopaulo@gmail.com",
+   "id": "smc-emia",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  },
+  {
+   "g": "Atendimento",
+   "sigla": "ATD",
+   "unidade": "Atendimento ao público",
+   "titular": "Luiz Carlos Pereira Maciel",
+   "andar": 1,
+   "tel": "3397-0149",
+   "email": "lcpmaciel@prefeitura.sp.gov.br",
+   "id": "smc-atd",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+    "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512"
+   ]
+  }
+ ],
+ "matarazzo": [
+  {
+   "sigla": "SGM",
+   "org": "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964",
+   "nome": "Secretaria de Governo Municipal",
+   "andar": 5,
+   "titular": "Edson Aparecido dos Santos",
+   "tel": "3113-8000",
+   "email": "agendasgm@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974",
+   "id": "mat-sgm",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974",
+    "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964"
+   ]
+  },
+  {
+   "sigla": "SEGES",
+   "org": "https://prefeitura.sp.gov.br/web/gestao/w/acesso_a_informacao/23582",
+   "nome": "Secretaria Municipal de Gestão",
+   "andar": 8,
+   "titular": "Marcela Arruda",
+   "tel": "3113-8122",
+   "email": "seges@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/gestao/w/acesso_a_informacao/178024",
+   "id": "mat-seges",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/gestao/w/acesso_a_informacao/178024",
+    "https://prefeitura.sp.gov.br/web/gestao/w/acesso_a_informacao/23582"
+   ]
+  },
+  {
+   "sigla": "SECLIMA",
+   "org": "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964",
+   "nome": "Sec. Executiva de Mudanças Climáticas (SGM)",
+   "andar": 8,
+   "titular": "José Renato Nalini",
+   "tel": "3113-8498",
+   "email": "",
+   "url": "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974",
+   "id": "mat-seclima",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974",
+    "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964"
+   ]
+  },
+  {
+   "sigla": "Casa Civil",
+   "org": "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/245236",
+   "nome": "Casa Civil",
+   "andar": 9,
+   "titular": "Paulo Frange (Secretário-Chefe)",
+   "tel": "3113-8308",
+   "email": "casacivil@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/244751",
+   "id": "mat-casa-civil",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/244751",
+    "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/245236"
+   ]
+  },
+  {
+   "sigla": "SERI",
+   "org": "https://prefeitura.sp.gov.br/web/relacoes_institucionais/w/organogramaeestrutura",
+   "nome": "Sec. Especial de Relações Institucionais",
+   "andar": 9,
+   "titular": "Paulo Jesus Frange",
+   "tel": "3113-8308",
+   "email": "sicseri@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/relacoes_institucionais/w/listadeservidores",
+   "id": "mat-seri",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/relacoes_institucionais/w/listadeservidores",
+    "https://prefeitura.sp.gov.br/web/relacoes_institucionais/w/organogramaeestrutura"
+   ]
+  },
+  {
+   "sigla": "SMJ",
+   "org": "https://prefeitura.sp.gov.br/web/justica/w/acesso_a_informacao/247951",
+   "nome": "Secretaria Municipal de Justiça",
+   "andar": 10,
+   "titular": "André Lemos Jorge",
+   "tel": "3113-8230",
+   "email": "smjustica@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/justica/w/acesso_a_informacao/315",
+   "id": "mat-smj",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/justica/w/acesso_a_informacao/315",
+    "https://prefeitura.sp.gov.br/web/justica/w/acesso_a_informacao/247951"
+   ]
+  },
+  {
+   "sigla": "PGM",
+   "org": "https://prefeitura.sp.gov.br/web/procuradoria_geral/w/acesso_a_informacao/178678",
+   "nome": "Procuradoria Geral do Município",
+   "andar": 10,
+   "titular": "Luciana Sant'Ana Nardi",
+   "tel": "3113-8614",
+   "email": "pgmgabinete@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/procuradoria_geral/w/acesso_a_informacao/309349",
+   "id": "mat-pgm",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/procuradoria_geral/w/acesso_a_informacao/309349",
+    "https://prefeitura.sp.gov.br/web/procuradoria_geral/w/acesso_a_informacao/178678"
+   ]
+  },
+  {
+   "sigla": "CGM",
+   "org": "https://prefeitura.sp.gov.br/web/controladoria_geral/w/acesso_a_informacao/149594",
+   "nome": "Controladoria Geral do Município",
+   "andar": 10,
+   "titular": "Daniel Falcão",
+   "tel": "3113-8234",
+   "email": "controladoriageral@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/controladoria_geral/w/acesso_a_informacao/151866",
+   "id": "mat-cgm",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/controladoria_geral/w/acesso_a_informacao/151866",
+    "https://prefeitura.sp.gov.br/web/controladoria_geral/w/acesso_a_informacao/149594"
+   ]
+  },
+  {
+   "sigla": "SEPLAN",
+   "org": "https://prefeitura.sp.gov.br/web/planejamento/w/a-secretaria",
+   "nome": "Secretaria Municipal de Planejamento e Eficiência",
+   "andar": 11,
+   "titular": "Cibele Molina (Secretária, segundo o organograma) · Adjunto: Fabricio Augusto dos Santos Reis",
+   "tel": "3113-9510",
+   "email": "seplan@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/planejamento/w/equipe",
+   "id": "mat-seplan",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/planejamento/w/equipe",
+    "https://prefeitura.sp.gov.br/web/planejamento/w/a-secretaria"
+   ],
+   "checar_nomes": [
+    "Cibele Molina",
+    "Fabricio Augusto dos Santos Reis"
+   ]
+  },
+  {
+   "sigla": "SEPLAN/Informações",
+   "org": "https://prefeitura.sp.gov.br/web/planejamento/w/a-secretaria",
+   "nome": "Sec. Executiva de Informações e Monitoramento Estratégicos",
+   "andar": 11,
+   "titular": "Cibele Molina",
+   "tel": "3113-8578",
+   "email": "cibelemolina@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/planejamento/w/equipe-seplan",
+   "id": "mat-seplan-informa-es",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/planejamento/w/equipe-seplan",
+    "https://prefeitura.sp.gov.br/web/planejamento/w/a-secretaria"
+   ]
+  },
+  {
+   "sigla": "SEDP",
+   "org": "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964",
+   "nome": "Sec. Executiva de Desestatização e Parcerias (SGM)",
+   "andar": 11,
+   "titular": "ver página",
+   "tel": "3113-8118",
+   "email": "desestatizacao@prefeitura.sp.gov.br",
+   "url": "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974",
+   "id": "mat-sedp",
+   "fontes": [
+    "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177974",
+    "https://prefeitura.sp.gov.br/web/governo/w/acesso_a_informacao/177964"
+   ]
+  }
+ ],
+ "links": {
+  "smc_organograma_pdf": "https://prefeitura.sp.gov.br/documents/d/cultura/organograma-smc-1-pdf",
+  "smc_organograma": "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512",
+  "smc_contatos": "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
+  "smc_servidores_xlsx": "https://prefeitura.sp.gov.br/documents/d/cultura/servidores-abr_2026-smc-xlsx",
+  "pmsp_organograma": "https://prefeitura.sp.gov.br/documents/d/gestao/organograma-pmsp-indireta-especificada-maio-2025-pptx"
+ }
+}

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contatos SMC</title>
+<meta name="description" content="Contatos e organogramas da Secretaria Municipal de Cultura e dos órgãos do Edifício Matarazzo, com verificação mensal das fontes oficiais.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: balcão de consulta rápida, sóbrio, de redação de jornal
+   IDEA: o quadro de andares do saguão do prédio (diretório de lobby)
+   PICTURE: pilha de andares clicável que filtra a tabela
+   COLOUR and TYPE: rosa-pálido, tinta escura, teal e clarete; Libre Franklin
+   LAYOUT: abas no topo; quadro do prédio + tabela ordenável e filtrável */
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--card:light-dark(#fff6f3,#261d19);--ink:light-dark(#1a1817,#f3e9e4);--quiet:light-dark(#5c524e,#b5a8a2);--line:light-dark(#e8c3b8,#3e302a);--teal:light-dark(#0d7680,#4fb3bc);--claret:light-dark(#990f3d,#e0638d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.theme{font:600 14px "Libre Franklin",sans-serif;border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.lk{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.status{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 16px;font-size:14px}
+.status .warnline,.warnline{color:var(--claret);font-weight:600}
+.upd,.upd2{font:600 14px "Libre Franklin",sans-serif;border-radius:8px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.upd{background:var(--teal);color:#fff}.upd2{border:1px solid var(--ink);color:var(--ink)}
+.bd{font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;vertical-align:1px}
+.bd.ok{background:light-dark(#d6efe9,#1d3a37);color:var(--teal)}.bd.rv{background:light-dark(#f6d2dc,#4a1f2c);color:var(--claret)}
+.sub{color:var(--quiet);margin:0 0 18px;font-size:14px}
+nav{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2px solid var(--ink);margin-bottom:22px}
+nav button{font:600 15px "Libre Franklin",sans-serif;background:none;border:0;color:var(--quiet);padding:12px 16px;min-height:44px;cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--claret)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.bldg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.bldg h3{margin:0 0 4px;font-size:15px}.bldg p{margin:0 0 10px;font-size:13px;color:var(--quiet)}
+.floor{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:7px 4px;cursor:pointer;color:var(--ink);font:13px "Libre Franklin",sans-serif;min-height:40px}
+.floor b{font-weight:800;font-size:15px;color:var(--teal)}
+.floor:hover,.floor.on{background:light-dark(#ffd3c8,#33251f)}
+.floor.on b{color:var(--claret)}
+.chips{display:flex;flex-wrap:wrap;gap:4px}.chip{border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:12px;white-space:nowrap}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+input,select{font:16px "Libre Franklin",sans-serif;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-height:44px}
+.tools input{flex:1 1 220px}
+.count{font-size:13px;color:var(--quiet)}
+.clear{font:600 14px "Libre Franklin",sans-serif;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;font-size:14px}
+th{text-align:left;font-size:13px;padding:0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+th button{all:unset;display:block;padding:10px 10px 4px;cursor:pointer;font-weight:600;white-space:nowrap}
+th button::after{content:" ↕";color:var(--quiet)}th button[data-dir=asc]::after{content:" ▲";color:var(--claret)}th button[data-dir=desc]::after{content:" ▼";color:var(--claret)}
+th input{width:100%;font-size:13px;padding:5px 8px;min-height:32px;margin:2px 0 8px;border-radius:6px}
+th .f{padding:0 10px}
+td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+td.tel{white-space:nowrap;font-variant-numeric:tabular-nums}
+td .sig{font-weight:800}
+.mail{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.mail span{overflow-wrap:anywhere}
+.cp{font:600 12px "Libre Franklin",sans-serif;border:1px solid var(--line);background:none;color:var(--teal);border-radius:6px;padding:4px 8px;cursor:pointer;min-height:28px}
+.note{font-size:13px;color:var(--quiet);margin-top:12px}
+a{color:var(--teal)}
+.warn{color:var(--claret);font-weight:600}
+/* organograma */
+.org{display:grid;gap:14px}
+.top{display:flex;justify-content:center}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.box.main{border:2px solid var(--claret)}
+.box h4{margin:0;font-size:15px}.box small{color:var(--quiet);font-size:13px;display:block}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.col h3{font-size:13px;text-transform:none;color:var(--quiet);margin:0 0 6px;font-weight:600;border-bottom:2px solid var(--teal);padding-bottom:4px}
+.unit{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px;color:var(--ink);font:14px "Libre Franklin",sans-serif;cursor:pointer;min-height:44px}
+.unit:hover{border-color:var(--teal)}
+.unit b{font-weight:800}.unit em{display:block;font-style:normal;font-size:12.5px;color:var(--quiet)}
+.unit.defato{border-style:dashed;border-color:var(--claret)}
+.legend{font-size:13px;color:var(--quiet);display:flex;gap:16px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:18px;height:12px;border:1px solid var(--line);border-radius:3px;margin-right:6px;vertical-align:-1px}
+.legend .d::before{border:1px dashed var(--claret)}
+.connector{height:18px;border-left:2px solid var(--line);margin:0 auto;width:0}
+[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:13px}.stack thead tr:first-child th:not(:first-child){display:none}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--quiet);font-size:12px}.stack td:empty{display:none}.stack tbody tr{border-top:1px solid var(--line);padding-inline:10px}}
+@media (prefers-reduced-motion:no-preference){.floor,.unit{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<div class="band">
+<div class="head"><h1>Contatos e organograma da Cultura</h1><button class="theme" id="theme" aria-label="Alternar tema claro ou escuro">◐ Tema escuro</button></div>
+<p class="sub">Secretaria Municipal de Cultura e Economia Criativa · sede R. Líbero Badaró, 346/350 · PABX (11) 3397-0000 · dados copiados das páginas oficiais da Prefeitura</p>
+<div class="status"><span id="chk">Carregando…</span><a class="upd" href="https://github.com/micadw/contatos-smc/actions/workflows/verificar.yml">Verificar fontes agora</a><a class="upd2" href="https://github.com/micadw/contatos-smc/issues?q=is%3Aissue+label%3Averificacao">Ver pendências</a></div>
+<nav role="tablist" aria-label="Seções">
+<button role="tab" id="t-contatos" data-v="contatos" aria-selected="true">Contatos SMC</button>
+<button role="tab" id="t-organograma" data-v="organograma" aria-selected="false">Organograma SMC</button>
+<button role="tab" id="t-matarazzo" data-v="matarazzo" aria-selected="false">Edifício Matarazzo</button>
+</nav>
+
+<section id="v-contatos" role="tabpanel" aria-labelledby="t-contatos">
+<div class="grid">
+<aside class="bldg" aria-label="Andares da sede">
+<h3>Quadro de andares · Líbero Badaró 346</h3>
+<p>Toque num andar para filtrar a tabela.</p>
+<div id="floors"></div>
+<button class="floor" data-floor="fora"><b>—</b><span>Fora da sede (bibliotecas, museus, CCSP…)</span></button>
+</aside>
+<div>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar nome, unidade, e-mail, telefone…" aria-label="Busca geral">
+<select id="grp" aria-label="Grupo"><option value="">Todos os grupos</option></select>
+<button class="clear" id="clr">Limpar filtros</button>
+<span class="count" id="cnt"></span>
+</div>
+<table class="stack" id="tab">
+<thead><tr>
+<th><button data-k="sigla">Sigla</button><div class="f"><input data-fk="sigla" aria-label="Filtrar sigla" placeholder="filtrar"></div></th>
+<th><button data-k="unidade">Unidade</button><div class="f"><input data-fk="unidade" aria-label="Filtrar unidade" placeholder="filtrar"></div></th>
+<th><button data-k="titular">Titular</button><div class="f"><input data-fk="titular" aria-label="Filtrar titular" placeholder="filtrar"></div></th>
+<th><button data-k="local">Local / andar</button><div class="f"><input data-fk="local" aria-label="Filtrar local" placeholder="ex.: 9º"></div></th>
+<th><button data-k="tel">Telefone</button><div class="f"><input data-fk="tel" aria-label="Filtrar telefone" placeholder="filtrar"></div></th>
+<th><button data-k="email">E-mail</button><div class="f"><input data-fk="email" aria-label="Filtrar e-mail" placeholder="filtrar"></div></th>
+</tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="note">Telefones 3397-XXXX são do PABX da sede; o ramal interno costuma ser os 4 últimos dígitos (confirmar). <span class="warn">CONPRESP:</span> as páginas oficiais divergem quanto ao titular. Fontes: <a href="https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061">Lista de Servidores e Contatos</a> · <a href="https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512">Organograma e Estrutura</a> · <a href="https://prefeitura.sp.gov.br/documents/d/cultura/servidores-abr_2026-smc-xlsx">lista nominal de servidores (XLSX, abr/2026)</a></p>
+</div>
+</div>
+</section>
+
+<section id="v-organograma" role="tabpanel" aria-labelledby="t-organograma" hidden>
+<div class="org">
+<div class="top"><div class="box main"><h4>Secretário Municipal</h4><small>José Antônio Silva Parente (Totó Parente) · 8º · 3397-0010</small></div></div>
+<div class="connector"></div>
+<div class="cols">
+<div class="box"><h4>Secretário-Adjunto</h4><small>Rodrigo Massi da Silva · 10º · 3397-0094</small></div>
+<div class="box"><h4>Chefia de Gabinete</h4><small>Rogério Custódio de Oliveira · 9º · 3397-0014</small></div>
+</div>
+<div class="connector"></div>
+<div class="cols" id="orgcols"></div>
+<p class="note">A página oficial lista as unidades sem a linha de subordinação em texto; os agrupamentos acima são funcionais. Confira a hierarquia no <a href="https://prefeitura.sp.gov.br/documents/d/cultura/organograma-smc-1-pdf">organograma oficial (PDF)</a>, na <a href="https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/28512">página Organograma e Estrutura</a> e no Decreto 58.207. Toque numa unidade para ver o contato.</p>
+</div>
+</section>
+
+<section id="v-matarazzo" role="tabpanel" aria-labelledby="t-matarazzo" hidden>
+<div class="grid">
+<aside class="bldg" aria-label="Andares do Edifício Matarazzo">
+<h3>Edifício Matarazzo · Viaduto do Chá, 15</h3>
+<p>Sede da Prefeitura. Toque num andar para filtrar.</p>
+<div id="mfloors"></div>
+</aside>
+<div>
+<div class="tools"><input id="mq" type="search" placeholder="Buscar órgão, titular, e-mail…" aria-label="Busca no Matarazzo"><span class="count" id="mcnt"></span></div>
+<table class="stack" id="mtab">
+<thead><tr>
+<th><button data-k="sigla">Órgão</button></th>
+<th><button data-k="andar">Andar</button></th>
+<th><button data-k="titular">Titular</button></th>
+<th><button data-k="tel">Telefone</button></th>
+<th><button data-k="email">E-mail</button></th>
+<th>Organograma</th>
+<th>Contatos</th>
+</tr></thead>
+<tbody id="mrows"></tbody>
+</table>
+<p class="note">Se um link não abrir dentro do Claude, use "Copiar link" e cole numa aba nova. "Organograma" abre a página oficial "Organograma e Estrutura Administrativa" do órgão; "Contatos" abre a "Lista de Servidores e Contatos". SEDP e SECLIMA são secretarias executivas da SGM e usam o organograma dela. Visão geral: <a href="https://prefeitura.sp.gov.br/documents/d/gestao/organograma-pmsp-indireta-especificada-maio-2025-pptx">organograma consolidado da PMSP</a> (SEGES, maio/2025, arquivo .pptx). Lista parcial: órgãos com endereço confirmado no Viaduto do Chá, 15. Protocolo da SGM no 3º andar (entrada).</p>
+</div>
+</div>
+</section>
+</div>
+
+<script>
+{
+let S=[],M=[],ST={registros:{}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const badge=r=>{const x=ST.registros[r.id];if(!x)return"";return x.status==="ok"?`<span class="bd ok" title="Conferido na fonte oficial">ok</span>`:`<span class="bd rv" title="${esc(x.status+(x.faltando.length?": não encontrado "+x.faltando.join(", "):""))}">revisar</span>`;};
+const mailCell=e=>e?`<div class="mail"><span>${esc(e)}</span><button class="cp" data-copy="${esc(e)}">Copiar</button></div>`:"";
+
+function iniciar(){
+/* ---- Contatos ---- */
+const st={q:"",grp:"",floor:"",f:{},k:"andar",dir:"desc"};
+const grps=[...new Set(S.map(r=>r.g))];
+document.getElementById("grp").innerHTML+=grps.map(g=>`<option>${esc(g)}</option>`).join("");
+const floorsN=[...new Set(S.filter(r=>r.andar).map(r=>r.andar))].sort((a,b)=>b-a);
+document.getElementById("floors").innerHTML=floorsN.map(n=>`<button class="floor" data-floor="${n}"><b>${n}º</b><span class="chips">${S.filter(r=>r.andar===n).map(r=>`<span class="chip">${esc(r.sigla)}</span>`).join("")}</span></button>`).join("");
+const sortVal=(r,k)=>k==="local"||k==="andar"?(r.andar??-1):norm(r[k]);
+function renderC(){
+  let rows=S.filter(r=>{
+    if(st.grp&&r.g!==st.grp)return false;
+    if(st.floor==="fora"&&r.andar)return false;
+    if(st.floor&&st.floor!=="fora"&&String(r.andar)!==st.floor)return false;
+    for(const [k,v] of Object.entries(st.f)){if(v&&!norm(r[k]).includes(norm(v)))return false;}
+    if(st.q&&!norm([r.sigla,r.unidade,r.titular,r.local,r.tel,r.email,r.g].join(" ")).includes(norm(st.q)))return false;
+    return true;});
+  const k=st.k,d=st.dir==="asc"?1:-1;
+  rows.sort((a,b)=>{const x=sortVal(a,k),y=sortVal(b,k);return x<y?-d:x>y?d:0;});
+  document.getElementById("rows").innerHTML=rows.map(r=>`<tr><td><span class="sig">${esc(r.sigla)}</span> ${badge(r)}</td><td>${esc(r.unidade)}</td><td>${esc(r.titular)}</td><td>${esc(r.local)}</td><td class="tel">${esc(r.tel)}</td><td>${mailCell(r.email)}</td></tr>`).join("")||`<tr><td colspan="6">Nenhum contato com esses filtros.</td></tr>`;
+  document.getElementById("cnt").textContent=`${rows.length} de ${S.length}`;
+  document.querySelectorAll("#tab th button").forEach(b=>{b.dataset.dir=b.dataset.k===st.k||(st.k==="andar"&&b.dataset.k==="local")?st.dir:"";});
+  document.querySelectorAll("#v-contatos .floor").forEach(b=>b.classList.toggle("on",b.dataset.floor===st.floor));
+}
+document.querySelectorAll("#tab th button").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.k==="local"?"andar":b.dataset.k;st.dir=st.k===k&&st.dir==="asc"?"desc":"asc";st.k=k;renderC();}));
+document.querySelectorAll("#tab th input").forEach(i=>i.addEventListener("input",()=>{st.f[i.dataset.fk]=i.value;renderC();}));
+document.getElementById("q").addEventListener("input",e=>{st.q=e.target.value;renderC();});
+document.getElementById("grp").addEventListener("change",e=>{st.grp=e.target.value;renderC();});
+document.getElementById("v-contatos").addEventListener("click",e=>{const f=e.target.closest(".floor");if(f){st.floor=st.floor===f.dataset.floor?"":f.dataset.floor;renderC();}});
+document.getElementById("clr").addEventListener("click",()=>{st.q="";st.grp="";st.floor="";st.f={};document.getElementById("q").value="";document.getElementById("grp").value="";document.querySelectorAll("#tab th input").forEach(i=>i.value="");renderC();});
+
+/* ---- Organograma ---- */
+const order=["Assessorias","Área-meio","Finalísticas","Patrimônio","Equipamentos"];
+document.getElementById("orgcols").innerHTML=order.map(g=>`<div class="col"><h3>${esc(g)}</h3>${S.filter(r=>r.g===g).map(r=>`<button class="unit" data-sig="${esc(r.sigla)}"><b>${esc(r.sigla)}</b> · ${esc(r.unidade)}<em>${esc(r.titular)}${r.tel?" · "+esc(r.tel):""}</em></button>`).join("")}</div>`).join("");
+document.getElementById("orgcols").addEventListener("click",e=>{const u=e.target.closest("button.unit");if(!u)return;st.q=u.dataset.sig;st.grp="";st.floor="";st.f={};document.getElementById("q").value=st.q;go("contatos");renderC();});
+
+/* ---- Matarazzo ---- */
+const ms={q:"",floor:"",k:"andar",dir:"desc"};
+const mf=[...new Set(M.map(r=>r.andar))].sort((a,b)=>b-a);
+document.getElementById("mfloors").innerHTML=mf.map(n=>`<button class="floor" data-floor="${n}"><b>${n}º</b><span class="chips">${M.filter(r=>r.andar===n).map(r=>`<span class="chip">${esc(r.sigla)}</span>`).join("")}</span></button>`).join("")+`<div class="floor" style="cursor:default"><b>3º</b><span>Entrada e protocolo SGM</span></div>`;
+function renderM(){
+  let rows=M.filter(r=>(!ms.floor||String(r.andar)===ms.floor)&&(!ms.q||norm([r.sigla,r.nome,r.titular,r.tel,r.email].join(" ")).includes(norm(ms.q))));
+  const k=ms.k,d=ms.dir==="asc"?1:-1;
+  rows.sort((a,b)=>{const x=k==="andar"?a.andar:norm(a[k]),y=k==="andar"?b.andar:norm(b[k]);return x<y?-d:x>y?d:0;});
+  document.getElementById("mrows").innerHTML=rows.map(r=>`<tr><td><span class="sig">${esc(r.sigla)}</span> ${badge(r)}<br><small>${esc(r.nome)}</small></td><td>${esc(r.andar)}º</td><td>${esc(r.titular)}</td><td class="tel">${esc(r.tel)}</td><td>${mailCell(r.email)}</td><td><div class="lk"><a href="${esc(r.org)}">Organograma</a><button class="cp" data-copy="${esc(r.org)}">Copiar link</button></div></td><td><div class="lk"><a href="${esc(r.url)}">Contatos</a><button class="cp" data-copy="${esc(r.url)}">Copiar link</button></div></td></tr>`).join("");
+  document.getElementById("mcnt").textContent=`${rows.length} de ${M.length}`;
+  document.querySelectorAll("#mtab th button").forEach(b=>b.dataset.dir=b.dataset.k===ms.k?ms.dir:"");
+  document.querySelectorAll("#mfloors .floor").forEach(b=>b.classList.toggle("on",b.dataset.floor===ms.floor));
+}
+document.querySelectorAll("#mtab th button").forEach(b=>b.addEventListener("click",()=>{ms.dir=ms.k===b.dataset.k&&ms.dir==="asc"?"desc":"asc";ms.k=b.dataset.k;renderM();}));
+document.getElementById("mq").addEventListener("input",e=>{ms.q=e.target.value;renderM();});
+document.getElementById("mfloors").addEventListener("click",e=>{const f=e.target.closest("button.floor");if(f){ms.floor=ms.floor===f.dataset.floor?"":f.dataset.floor;renderM();}});
+
+renderC();renderM();
+}
+/* ---- copiar ---- */
+document.body.addEventListener("click",async e=>{const b=e.target.closest(".cp");if(!b)return;if(!b.dataset.t)b.dataset.t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="Copiado";}catch(_){b.textContent="Selecione e copie";}const t0=b.dataset.t||(b.dataset.t=b.textContent);setTimeout(()=>b.textContent=b.dataset.t==="Copiado"?"Copiar":b.dataset.t,1500);});
+
+/* ---- abas ---- */
+const views=["contatos","organograma","matarazzo"];
+function go(v){if(!views.includes(v))v="contatos";views.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v;document.getElementById("t-"+x).setAttribute("aria-selected",x===v);});if(location.hash!=="#"+v){try{history.replaceState(null,"","#"+v);}catch(_){location.hash=v;}}}
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.v)));
+window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const h=c.closest('table').tHead.rows[0].cells[i];c.dataset.l=h?(h.querySelector('button')?.textContent||h.textContent).trim():'';}}).observe(document.body,{childList:true,subtree:true});
+const ext=()=>document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer";});
+new MutationObserver(ext).observe(document.body,{childList:true,subtree:true});
+const tb=document.getElementById("theme"),root=document.documentElement;
+const setT=t=>{root.dataset.theme=t;tb.textContent=t==="dark"?"◑ Tema claro":"◐ Tema escuro";try{localStorage.setItem("smc-tema",t);}catch(_){}};
+let t0=null;try{t0=localStorage.getItem("smc-tema");}catch(_){}
+setT(t0||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+tb.addEventListener("click",()=>setT(root.dataset.theme==="dark"?"light":"dark"));
+go(location.hash.slice(1));
+Promise.all([fetch("data/contatos.json",{cache:"no-store"}).then(r=>r.json()),fetch("data/status.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,st])=>{
+  S=d.smc;M=d.matarazzo;S.forEach(r=>{r.local=r.andar?r.andar+"º andar":(r.local||"");});
+  if(st)ST=st;
+  const n=Object.values(ST.registros||{}).filter(x=>x.status!=="ok").length;
+  document.getElementById("chk").textContent=st?`Última verificação nas fontes oficiais: ${st.verificado_em} · ${n?n+" registro(s) a revisar":"tudo conferido"}`:"Fontes ainda não verificadas automaticamente";
+  if(n)document.getElementById("chk").classList.add("warnline");
+  iniciar();ext();
+}).catch(()=>{document.getElementById("rows").innerHTML='<tr><td colspan="6">Não foi possível carregar os dados.</td></tr>';});
+}
+</script>
+</body>
+</html>
