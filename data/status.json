@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-01 15:58",
+ "verificado_em": "2026-12-01 16:01",
  "fontes": {
   "https://prefeitura.sp.gov.br/web/casa_civil/w/acesso_a_informacao/244751": {
    "ok": true,
@@ -111,10 +111,8 @@
    "faltando": []
   },
   "smc-atpc": {
-   "status": "revisar",
-   "faltando": [
-    "telefone"
-   ]
+   "status": "ok",
+   "faltando": []
   },
   "smc-ac": {
    "status": "ok",
@@ -153,10 +151,8 @@
    "faltando": []
   },
   "smc-sfc": {
-   "status": "revisar",
-   "faltando": [
-    "e-mail"
-   ]
+   "status": "ok",
+   "faltando": []
   },
   "smc-ncc": {
    "status": "ok",
@@ -199,10 +195,8 @@
    "faltando": []
   },
   "smc-emia": {
-   "status": "revisar",
-   "faltando": [
-    "e-mail"
-   ]
+   "status": "ok",
+   "faltando": []
   },
   "smc-atd": {
    "status": "ok",
@@ -245,10 +239,8 @@
    "faltando": []
   },
   "mat-seplan-informa-es": {
-   "status": "revisar",
-   "faltando": [
-    "e-mail"
-   ]
+   "status": "ok",
+   "faltando": []
   },
   "mat-sedp": {
    "status": "ok",
